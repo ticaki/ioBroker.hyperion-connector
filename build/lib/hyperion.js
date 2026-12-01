@@ -434,8 +434,7 @@ class Hyperion extends import_library.BaseClass {
                 try {
                   const obj = await this.adapter.getObjectAsync(this.UDN);
                   if (obj && obj.native && obj.native.token) {
-                    delete obj.native.token;
-                    await this.adapter.setObject(obj._id, obj);
+                    await this.adapter.extendObject(this.UDN, { native: { token: "" } });
                   }
                 } catch (e) {
                   this.log.debug(`clear bad token: ${e instanceof Error ? e.message : String(e)}`);

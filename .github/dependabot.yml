@@ -8,8 +8,8 @@ updates:
   - package-ecosystem: 'npm'
     directory: '/'
     schedule:
-      interval: 'monthly'
-      time: '12:00'
+      interval: 'cron'
+      cronjob: '17 4 9 * *'
       timezone: 'Europe/Berlin'
     open-pull-requests-limit: 15
     assignees:
@@ -17,12 +17,16 @@ updates:
     versioning-strategy: 'increase'
     cooldown:
       default-days: 7
+    ignore:
+      - dependency-name: '@types/node'
+        update-types:
+          - 'version-update:semver-major'
 
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:
-      interval: 'monthly'
-      time: '12:00'
+      interval: 'cron'
+      cronjob: '43 5 9 * *'
       timezone: 'Europe/Berlin'
     open-pull-requests-limit: 15
     assignees:

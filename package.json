@@ -18,13 +18,13 @@
     "url": "https://github.com/ticaki/ioBroker.hyperion-connector.git"
   },
   "engines": {
-    "node": ">= 22"
+    "node": ">= 22.12.0"
   },
   "dependencies": {
     "@iobroker/adapter-core": "^3.4.3",
     "fast-xml-parser": "^5.12.1",
-    "node-ssdp": "^4.0.1",
-    "ws": "^8.23.0"
+    "node-ssdp": "^6.0.0",
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@alcalzone/release-script": "^5.2.1",
@@ -35,7 +35,7 @@
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/testing": "^6.3.4",
     "@tsconfig/node22": "^22.0.7",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "@types/node-ssdp": "^4.0.4",
     "@types/ws": "^8.18.2",
     "rimraf": "^6.1.4",

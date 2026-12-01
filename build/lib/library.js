@@ -717,7 +717,7 @@ class Library extends BaseClass {
     const result = {};
     for (const l of language) {
       try {
-        const i = await Promise.resolve().then(() => __toESM(require(`../../admin/i18n/${l}/translations.json`)));
+        const i = await Promise.resolve().then(() => __toESM(require(`../../admin/i18n/${l}.json`)));
         if (i[key] !== void 0) {
           result[l] = i[key];
         }
@@ -742,7 +742,7 @@ class Library extends BaseClass {
     }
     if (force || this.language != language) {
       try {
-        this.translation = await Promise.resolve().then(() => __toESM(require(`../../admin/i18n/${language}/translations.json`)));
+        this.translation = await Promise.resolve().then(() => __toESM(require(`../../admin/i18n/${language}.json`)));
         this.language = language;
         return true;
       } catch {

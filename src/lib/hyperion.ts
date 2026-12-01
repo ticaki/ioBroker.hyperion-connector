@@ -478,8 +478,8 @@ export class Hyperion extends BaseClass {
                                 try {
                                     const obj = await this.adapter.getObjectAsync(this.UDN);
                                     if (obj && obj.native && obj.native.token) {
-                                        delete obj.native.token;
-                                        await this.adapter.setObject(obj._id, obj);
+                                        // extendObject merges and can't delete keys; an empty token counts as missing
+                                        await this.adapter.extendObject(this.UDN, { native: { token: '' } });
                                     }
                                 } catch (e) {
                                     this.log.debug(`clear bad token: ${e instanceof Error ? e.message : String(e)}`);

@@ -108,7 +108,7 @@ The `controls/<group>/activate` button pattern is used for set-and-apply command
 - **Admin UI**: `admin/jsonConfig.json` (declarative). Don't add HTML admin.
 - **News**: every release adds an entry under `io-package.json` `common.news.<version>`
   with all locales. Use `npm run translate` to fill the locales from English.
-- **Versions**: Node >= 20, js-controller >= 6.0.11, admin >= 7.6.20.
+- **Versions**: Node >= 22.12, js-controller >= 6.0.11, admin >= 7.6.20.
   Don't lower these without a concrete reason.
 
 ## Working with the state tree
@@ -214,7 +214,7 @@ Reference docs:
   on it as the "the adapter boots at all" gate. Add new integration tests as
   separate files.
 - Don't bump engine/dep mins without a concrete reason — the adapter is
-  declared compatible from Node 20, js-controller 6.0.11, admin 7.6.20.
+  declared compatible from Node 22.12, js-controller 6.0.11, admin 7.6.20.
 
 ## Common pitfalls
 
